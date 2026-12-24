@@ -1,0 +1,11 @@
+{
+	"name": "unit-converter",
+	"private": true,
+	"description": "Tests for the Unit Converter (the tool itself is plain files in ../docs/, served by GitHub Pages)",
+	"scripts": {
+		"test": "playwright test"
+	},
+	"devDependencies": {
+		"@playwright/test": "^1.66.1"
+	}
+}

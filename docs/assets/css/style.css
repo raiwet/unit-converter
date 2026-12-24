@@ -1,0 +1,26 @@
+/* The tool's own colours. look.js swaps in the site's when you come from raiwet.ca. */
+@layer tool {  /* after the shared layers, before states (see tool.css) */
+
+:where(html) { --brand: #0f6b57; }
+@media (prefers-color-scheme: dark) { :where(html) { --brand: #63d3b8; } }
+
+#kinds { margin: 0 0 1.6rem; }
+.tool #kinds span { min-height: 40px; padding: 0 1rem; }
+.kind section + section { margin-top: 0.6rem; }
+.unit-boxes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 0.8rem; align-items: end; }
+.tool .unit-boxes label { font-size: 0.95rem; line-height: 1.35; }
+.symbol { color: var(--text-muted); font-weight: 400; white-space: nowrap; }
+.tool .unit-boxes input { padding: 0 0.9rem; font-variant-numeric: tabular-nums; }
+.tool .status { margin: 0.5rem 0 0; }
+
+/* Temperatures: a ± inside the end of the box */
+.signed { position: relative; }
+.tool .signed input { padding-right: 3rem; }
+.tool .signed .minus { position: absolute; top: 6px; right: 6px; width: 36px; min-height: 36px; padding: 0; border-radius: 8px; font-size: 1.15rem; }
+
+/* On a computer: as many boxes to a row as fit */
+@media (min-width: 960px) {
+	.unit-boxes { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.2rem; }
+}
+
+}
