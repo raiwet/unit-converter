@@ -4,6 +4,14 @@ Everyday units (length, weight, volume, temperature, speed, area and time) and t
 
 Live at **[raiwet.ca/unit-converter](https://raiwet.ca/unit-converter/)**, served by GitHub Pages from `docs/`.
 
+## Before relying on it
+
+- **Check which gallon, barrel or ton a report means.** The barrel is the oil barrel (42 US gallons), and an imperial gallon is about 20% bigger than a US one.
+- **Pressures convert as they are.** It doesn't change gauge pressure into absolute, or the other way.
+- **A year is 365.25 days.**
+- **It shows up to seven digits.** That says nothing about how good the number you typed is.
+- **Sizes are the exact legal ones,** except where a comment in `units.js` says otherwise.
+
 ## Files
 
 | File | What it is |
